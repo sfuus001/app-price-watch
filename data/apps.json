@@ -116,6 +116,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:20:53.453Z"
+    },
+    {
+      "id": "6760401505",
+      "country": "th",
+      "name": "Fantasy Life i",
+      "developer": "Level-5 Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/89/cb/1389cb24-57ce-91c6-edbb-a7d7d64ea119/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/fantasy-life-i/id6760401505?uo=4",
+      "currency": "THB",
+      "normalPrice": 999,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:21:33.093Z"
     }
   ]
 }
