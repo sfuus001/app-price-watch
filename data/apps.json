@@ -25,6 +25,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:09:27.254Z"
+    },
+    {
+      "id": "1479933497",
+      "country": "th",
+      "name": "Disgaea 1 Complete",
+      "developer": "Nippon Ichi Software, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/96/d4/f0/96d4f0bf-39df-11ce-0ed9-71e5bc16fe80/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/disgaea-1-complete/id1479933497?uo=4",
+      "currency": "THB",
+      "normalPrice": 1190,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:09:49.942Z"
     }
   ]
 }
