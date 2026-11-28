@@ -1,1 +1,7 @@
-{ "meta": {}, "prices": {} }
+{
+  "meta": {
+    "emailLog": [],
+    "lastRun": "2026-11-28T17:56:31.829Z"
+  },
+  "prices": {}
+}
