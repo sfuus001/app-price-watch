@@ -51,6 +51,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:10:19.870Z"
+    },
+    {
+      "id": "6483223631",
+      "country": "th",
+      "name": "World's End Club",
+      "developer": "Izanagigames, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/99/a4/7299a4d9-3d72-eb6a-19e7-9bea65f863c8/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/worlds-end-club/id6483223631?uo=4",
+      "currency": "THB",
+      "normalPrice": 399,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:11:17.518Z"
     }
   ]
 }
