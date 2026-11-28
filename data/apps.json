@@ -142,6 +142,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:23:30.614Z"
+    },
+    {
+      "id": "6786246807",
+      "country": "th",
+      "name": "Fashion Mall Story",
+      "developer": "Kairosoft Co.,Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/52/67/3a526786-f052-1aad-a163-57ab69c99cf8/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/fashion-mall-story/id6786246807?uo=4",
+      "currency": "THB",
+      "normalPrice": 249,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:23:57.165Z"
     }
   ]
 }
