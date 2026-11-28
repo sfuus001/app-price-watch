@@ -13,7 +13,7 @@ const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const keyOf = a => `${a.country}:${a.id}`;
 
-const state = { apps: [], prices: {}, meta: {}, appsSha: null, results: [], resultsCountry: 'th', chart: null, cfg: loadCfg() };
+const state = { apps: [], prices: {}, meta: {}, appsSha: null, results: [], resultsCountry: 'th', chart: null, token: null, cfg: loadCfg() };
 
 /* ---------- config ---------- */
 function loadCfg() {
@@ -24,11 +24,41 @@ function loadCfg() {
     const seg = location.pathname.split('/').filter(Boolean)[0];
     repo = seg && !seg.includes('.') ? seg : location.hostname;
   }
-  const saved = JSON.parse(localStorage.getItem('pw-cfg') || '{}');
-  return { owner, repo, branch: 'main', token: '', country: 'th', ...saved };
+  const { token, ...saved } = JSON.parse(localStorage.getItem('pw-cfg') || '{}'); // drop old plain-text token
+  return { owner, repo, branch: 'main', country: 'th', tokenBox: null, ...saved };
 }
 const saveCfg = () => localStorage.setItem('pw-cfg', JSON.stringify(state.cfg));
-const canWrite = () => !!(state.cfg.owner && state.cfg.repo && state.cfg.token);
+const canWrite = () => !!(state.cfg.owner && state.cfg.repo && state.token);
+
+function needAuth() {
+  state.cfg.tokenBox ? $('#dlgUnlock').showModal() : openSettings();
+  return new Error('Unlock with your PIN (🔒) or add a token in ⚙️ Settings first');
+}
+
+/* ---------- token encryption (AES-GCM + PBKDF2) ---------- */
+const toB64 = u8 => btoa(String.fromCharCode(...u8));
+const fromB64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+async function pinKey(pin, salt) {
+  const base = await crypto.subtle.importKey('raw', new TextEncoder().encode(pin), 'PBKDF2', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'PBKDF2', salt, iterations: 600000, hash: 'SHA-256' },
+    base, { name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+}
+async function lockToken(token, pin) {
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const ct = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, await pinKey(pin, salt), new TextEncoder().encode(token));
+  return { salt: toB64(salt), iv: toB64(iv), ct: toB64(new Uint8Array(ct)) };
+}
+async function unlockToken(box, pin) {
+  const pt = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromB64(box.iv) }, await pinKey(pin, fromB64(box.salt)), fromB64(box.ct));
+  return new TextDecoder().decode(pt);
+}
+function updateLockBtn() {
+  const b = $('#btnLock');
+  b.classList.toggle('hidden', !state.cfg.tokenBox);
+  b.textContent = state.token ? '🔓' : '🔒';
+  b.title = state.token ? 'Lock now' : 'Unlock';
+}
 
 /* ---------- helpers ---------- */
 let toastTimer;
@@ -79,10 +109,10 @@ const itunesLookup = (id, country) =>
 
 /* ---------- GitHub storage ---------- */
 async function gh(path, opts = {}) {
-  const { owner, repo, token } = state.cfg;
+  const { owner, repo } = state.cfg;
   const res = await fetch(`https://api.github.com/repos/${owner}/${repo}${path}`, {
     cache: 'no-store', ...opts,
-    headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${token}`, ...(opts.headers || {}) },
+    headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${state.token}`, ...(opts.headers || {}) },
   });
   if (!res.ok) {
     const err = new Error(`GitHub API ${res.status}: ${(await res.text()).slice(0, 150)}`);
@@ -107,7 +137,7 @@ async function readJsonFile(path) {
 }
 
 async function saveApps(message) {
-  if (!canWrite()) { openSettings(); throw new Error('Add your GitHub token in Settings first'); }
+  if (!canWrite()) throw needAuth();
   const body = { message, branch: state.cfg.branch, content: b64encode(JSON.stringify({ apps: state.apps }, null, 2) + '\n') };
   if (state.appsSha) body.sha = state.appsSha;
   try {
@@ -304,7 +334,7 @@ function openChart(key) {
   $('#chartInfo').innerHTML = `Lowest ever: <strong>${fmt(v.lowest, v.currency)}</strong> · ${v.p.history?.length || 0} price change(s) recorded`;
   $('#dlgChart').showModal();
   state.chart?.destroy();
-  if (!window.Chart) return toast('Chart library failed to load', 'error');
+  if (!window.Chart) return toast('Chart library failed to load — upload chart.umd.min.js to your repo', 'error');
 
   const css = getComputedStyle(document.documentElement);
   const accent = css.getPropertyValue('--accent').trim();
@@ -331,7 +361,7 @@ function openChart(key) {
 }
 
 async function checkNow() {
-  if (!canWrite()) { openSettings(); return toast('Add your GitHub token in Settings first', 'error'); }
+  if (!canWrite()) return toast(needAuth().message, 'error');
   const btn = $('#btnCheck');
   btn.disabled = true;
   try {
@@ -344,7 +374,9 @@ async function checkNow() {
 
 function openSettings() {
   const f = $('#formSettings').elements;
-  ['owner', 'repo', 'branch', 'token'].forEach(k => (f[k].value = state.cfg[k] || ''));
+  ['owner', 'repo', 'branch'].forEach(k => (f[k].value = state.cfg[k] || ''));
+  f.token.value = f.pin.value = '';
+  f.token.placeholder = state.cfg.tokenBox ? '(saved & encrypted — leave blank to keep)' : 'github_pat_…';
   $('#dlgSettings').showModal();
 }
 
@@ -427,15 +459,41 @@ function init() {
     }, `Update ${a.name}`, 'Saved ✓');
   });
 
-  $('#formSettings').addEventListener('submit', e => {
+  $('#formSettings').addEventListener('submit', async e => {
     e.preventDefault();
     const f = e.target.elements;
-    ['owner', 'repo', 'branch', 'token'].forEach(k => (state.cfg[k] = f[k].value.trim()));
+    const token = f.token.value.trim(), pin = f.pin.value;
+    if (token && pin.length < 6) return toast('PIN must be at least 6 characters', 'error');
+    ['owner', 'repo', 'branch'].forEach(k => (state.cfg[k] = f[k].value.trim()));
     state.cfg.branch ||= 'main';
+    if (token) { state.cfg.tokenBox = await lockToken(token, pin); state.token = token; }
+    f.token.value = f.pin.value = '';
     saveCfg();
     $('#dlgSettings').close();
-    toast('Settings saved');
+    updateLockBtn();
+    toast('Settings saved 🔒');
     load();
+  });
+
+  $('#btnForget').addEventListener('click', () => {
+    if (!confirm('Delete the saved token from this browser?')) return;
+    state.cfg.tokenBox = null; state.token = null; saveCfg();
+    $('#dlgSettings').close(); updateLockBtn(); toast('Token removed'); load();
+  });
+
+  $('#btnLock').addEventListener('click', () => {
+    if (state.token) { state.token = null; updateLockBtn(); toast('Locked 🔒'); load(); }
+    else $('#dlgUnlock').showModal();
+  });
+
+  $('#formUnlock').addEventListener('submit', async e => {
+    e.preventDefault();
+    const input = e.target.elements.pin;
+    try {
+      state.token = await unlockToken(state.cfg.tokenBox, input.value);
+      $('#dlgUnlock').close(); updateLockBtn(); toast('Unlocked 🔓'); load();
+    } catch { toast('Wrong PIN', 'error'); }
+    input.value = '';
   });
 
   document.addEventListener('click', e => { if (e.target.matches('[data-close]')) e.target.closest('dialog').close(); });
@@ -445,7 +503,10 @@ function init() {
   $('#btnTheme').addEventListener('click', () => applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'));
   ['filterText', 'sortBy', 'saleOnly'].forEach(id => $('#' + id).addEventListener('input', render));
 
-  if (!canWrite()) toast('Read-only mode — add a GitHub token in ⚙️ Settings to make changes');
+  saveCfg(); // removes any old plain-text token from storage
+  updateLockBtn();
   load();
+  if (state.cfg.tokenBox) $('#dlgUnlock').showModal();
+  else toast('Read-only mode — add a GitHub token in ⚙️ Settings to make changes');
 }
 init();
