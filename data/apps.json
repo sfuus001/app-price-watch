@@ -77,6 +77,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:16:02.190Z"
+    },
+    {
+      "id": "6449748961",
+      "country": "th",
+      "name": "DEATH STRANDING DIRECTOR'S CUT",
+      "developer": "505 Games (US), Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/21/46/5221468f-2c43-80c3-a117-84de564442d9/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/death-stranding-directors-cut/id6449748961?uo=4",
+      "currency": "THB",
+      "normalPrice": 1490,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:16:54.566Z"
     }
   ]
 }
