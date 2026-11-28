@@ -38,6 +38,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:09:49.942Z"
+    },
+    {
+      "id": "6771652722",
+      "country": "th",
+      "name": "ONE PIECE: Grand Gourmet",
+      "developer": "Bandai Namco Entertainment Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/21/fe/ad21feac-4a5c-6aa2-6f95-7009a9d5c564/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/one-piece-grand-gourmet/id6771652722?uo=4",
+      "currency": "THB",
+      "normalPrice": 479,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:10:19.870Z"
     }
   ]
 }
