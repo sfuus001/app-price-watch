@@ -12,6 +12,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T17:59:37.423Z"
+    },
+    {
+      "id": "6711347049",
+      "country": "th",
+      "name": "Hero's Adventure",
+      "developer": "X.D. Network Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/92/1f/6b921fe4-bee4-1ca3-a5c9-867135fee5e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/heros-adventure/id6711347049?uo=4",
+      "currency": "THB",
+      "normalPrice": 249,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:09:27.254Z"
     }
   ]
 }
