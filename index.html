@@ -92,7 +92,10 @@
       <label>Branch<input name="branch" placeholder="main"></label>
       <label>Personal access token
         <input name="token" type="password" autocomplete="off" placeholder="github_pat_…">
-        <span class="hint">Stored only in this browser. Needs Contents + Actions (read & write) on this repo only.</span>
+      </label>
+      <label>PIN (6+ characters)
+        <input name="pin" type="password" autocomplete="new-password" placeholder="Used to encrypt the token">
+        <span class="hint">The token is saved encrypted with this PIN. You enter the PIN each time you open the page. Forgot it? Just create a new token.</span>
       </label>
       <div class="dlg-actions">
         <button type="button" class="btn" id="btnExport">⬇ Backup JSON</button>
