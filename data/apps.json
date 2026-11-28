@@ -90,6 +90,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:16:54.566Z"
+    },
+    {
+      "id": "683029090",
+      "country": "th",
+      "name": "FF IV: THE AFTER YEARS",
+      "developer": "SQUARE ENIX",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/04/c5/6c04c5fd-01da-97ce-37eb-920076c53299/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/ff-iv-the-after-years/id683029090?uo=4",
+      "currency": "THB",
+      "normalPrice": 499,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:19:13.470Z"
     }
   ]
 }
