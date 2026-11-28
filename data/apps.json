@@ -1,3 +1,17 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "id": "1406710800",
+      "country": "th",
+      "name": "Stardew Valley",
+      "developer": "ConcernedApe",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/stardew-valley/id1406710800?uo=4",
+      "currency": "THB",
+      "normalPrice": 199,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T17:59:37.423Z"
+    }
+  ]
 }
