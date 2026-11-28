@@ -3,10 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://itunes.apple.com; connect-src 'self' https://api.github.com; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>App Price Watch</title>
   <link rel="stylesheet" href="style.css">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://itunes.apple.com; connect-src 'self' https://api.github.com; img-src 'self' https: data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <script src="chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -98,9 +99,21 @@
         <span class="hint">The token is saved encrypted with this PIN. You enter the PIN each time you open the page. Forgot it? Just create a new token.</span>
       </label>
       <div class="dlg-actions">
+        <button type="button" class="btn danger" id="btnForget">Forget token</button>
         <button type="button" class="btn" id="btnExport">⬇ Backup JSON</button>
         <button type="button" class="btn" data-close>Cancel</button>
         <button class="btn primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dlgUnlock">
+    <form id="formUnlock">
+      <h2>🔒 Unlock</h2>
+      <label>PIN<input name="pin" type="password" autocomplete="current-password" required></label>
+      <div class="dlg-actions">
+        <button type="button" class="btn" data-close>Read-only</button>
+        <button class="btn primary">Unlock</button>
       </div>
     </form>
   </dialog>
