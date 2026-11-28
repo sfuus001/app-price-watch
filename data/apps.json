@@ -103,6 +103,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:19:13.470Z"
+    },
+    {
+      "id": "1512730607",
+      "country": "th",
+      "name": "Layton: Lost Future in HD",
+      "developer": "Level-5 Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/79/f7/50/79f7506c-0c34-8672-e315-a47f27ffe1c7/AppIcon-1x_U007emarketing-0-7-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/layton-lost-future-in-hd/id1512730607?uo=4",
+      "currency": "THB",
+      "normalPrice": 599,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:20:53.453Z"
     }
   ]
 }
