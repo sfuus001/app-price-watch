@@ -129,6 +129,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:21:33.093Z"
+    },
+    {
+      "id": "6468845068",
+      "country": "th",
+      "name": "GTA: San Andreas – Definitive",
+      "developer": "Rockstar Games",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e0/b1/40e0b18c-4b67-dccf-46e3-fd558202adad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/gta-san-andreas-definitive/id6468845068?uo=4",
+      "currency": "THB",
+      "normalPrice": 500,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-11-28T18:23:30.614Z"
     }
   ]
 }
