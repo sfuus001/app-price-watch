@@ -155,6 +155,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-11-28T18:23:57.165Z"
+    },
+    {
+      "id": "1543161449",
+      "country": "th",
+      "name": "Dungeon Village 2",
+      "developer": "Kairosoft Co.,Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/e0/25/9ce025dd-f750-3790-7d70-c3d10f4bf0ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/dungeon-village-2/id1543161449?uo=4",
+      "currency": "THB",
+      "normalPrice": 199,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-12-25T15:52:58.426Z"
     }
   ]
 }
