@@ -168,6 +168,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-12-25T15:52:58.426Z"
+    },
+    {
+      "id": "1623111026",
+      "country": "th",
+      "name": "Pocket Academy 3",
+      "developer": "Kairosoft Co.,Ltd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1b/ce/21/1bce214f-52f7-f8f2-5a38-076edf7fca50/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/pocket-academy-3/id1623111026?uo=4",
+      "currency": "THB",
+      "normalPrice": 199,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-12-25T15:55:51.745Z"
     }
   ]
 }
