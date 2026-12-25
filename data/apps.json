@@ -181,6 +181,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-12-25T16:20:03.082Z"
+    },
+    {
+      "id": "6756775816",
+      "country": "th",
+      "name": "Muv-Luv Alternative REMASTERED",
+      "developer": "aNCHOR Inc. (JAPAN)",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/a7/e9/2ba7e9c3-4213-ac24-3782-2bb79cfdd017/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/muv-luv-alternative-remastered/id6756775816?uo=4",
+      "currency": "THB",
+      "normalPrice": 399,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-12-25T16:20:08.157Z"
     }
   ]
 }
