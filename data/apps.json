@@ -181,6 +181,19 @@
       "targetPrice": null,
       "note": "",
       "addedAt": "2026-12-25T15:55:51.745Z"
+    },
+    {
+      "id": "6446021269",
+      "country": "th",
+      "name": "MEGA MAN X DiVE Offline",
+      "developer": "CAPCOM",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/d1/a8/cb/d1a8cb78-8bdd-04dc-4f2b-6573d1e52d33/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+      "url": "https://apps.apple.com/th/app/mega-man-x-dive-offline/id6446021269?uo=4",
+      "currency": "THB",
+      "normalPrice": 39,
+      "targetPrice": null,
+      "note": "",
+      "addedAt": "2026-12-25T15:57:52.673Z"
     }
   ]
 }
