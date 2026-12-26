@@ -5,7 +5,7 @@
       "2026-12-18T01:42:56.203Z",
       "2026-12-19T01:42:46.153Z"
     ],
-    "lastRun": "2026-12-25T15:47:18.057Z"
+    "lastRun": "2026-12-26T01:45:21.173Z"
   },
   "prices": {
     "th:1406710800": {
@@ -15,7 +15,7 @@
           "price": 199
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "Stardew Valley",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/df/12/0edf1230-3f6e-fbb3-7f72-f2aa844d100a/AppIcons-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
@@ -30,7 +30,7 @@
           "price": 249
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "Hero's Adventure",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/92/1f/6b921fe4-bee4-1ca3-a5c9-867135fee5e8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
@@ -45,7 +45,7 @@
           "price": 1190
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "Disgaea 1 Complete",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/96/d4/f0/96d4f0bf-39df-11ce-0ed9-71e5bc16fe80/AppIcon-0-1x_U007emarketing-0-0-GLES2_U002c0-512MB-sRGB-0-0-0-85-220-0-0-0-7.png/100x100bb.jpg",
@@ -60,41 +60,13 @@
           "price": 479
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "ONE PIECE: Grand Gourmet",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ad/21/fe/ad21feac-4a5c-6aa2-6f95-7009a9d5c564/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.jpg",
       "currency": "THB",
       "currentPrice": 479,
       "lowestPrice": 479
-    },
-    "th:6483223631": {
-      "history": [
-        {
-          "date": "2026-11-29T01:59:14.242Z",
-          "price": 399
-        },
-        {
-          "date": "2026-12-18T01:42:56.203Z",
-          "price": 149
-        },
-        {
-          "date": "2026-12-18T13:43:29.238Z",
-          "price": 399
-        },
-        {
-          "date": "2026-12-19T01:42:46.153Z",
-          "price": 149
-        }
-      ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
-      "available": true,
-      "name": "World's End Club",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/99/a4/7299a4d9-3d72-eb6a-19e7-9bea65f863c8/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-      "currency": "THB",
-      "currentPrice": 149,
-      "lowestPrice": 149,
-      "notifiedPrice": 149
     },
     "th:6746390893": {
       "history": [
@@ -103,7 +75,7 @@
           "price": 1270
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "Red Dead Redemption",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/8a/32/6f8a3229-8cba-326d-624a-55e900774f64/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
@@ -118,7 +90,7 @@
           "price": 1490
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "DEATH STRANDING DIRECTOR'S CUT",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/52/21/46/5221468f-2c43-80c3-a117-84de564442d9/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.jpg",
@@ -137,7 +109,7 @@
           "price": 249
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "FF IV: THE AFTER YEARS",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/04/c5/6c04c5fd-01da-97ce-37eb-920076c53299/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.jpg",
@@ -153,7 +125,7 @@
           "price": 599
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "Layton: Lost Future in HD",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/79/f7/50/79f7506c-0c34-8672-e315-a47f27ffe1c7/AppIcon-1x_U007emarketing-0-7-85-220.png/100x100bb.jpg",
@@ -172,7 +144,7 @@
           "price": 499
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "Fantasy Life i",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/84/13/5284132b-a8bd-9597-7e06-0f215b501534/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
@@ -188,7 +160,7 @@
           "price": 500
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "GTA: San Andreas – Definitive",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/e0/b1/40e0b18c-4b67-dccf-46e3-fd558202adad/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
@@ -203,13 +175,73 @@
           "price": 249
         }
       ],
-      "lastChecked": "2026-12-25T15:47:18.057Z",
+      "lastChecked": "2026-12-26T01:45:21.173Z",
       "available": true,
       "name": "Fashion Mall Story",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3a/52/67/3a526786-f052-1aad-a163-57ab69c99cf8/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.jpg",
       "currency": "THB",
       "currentPrice": 249,
       "lowestPrice": 249
+    },
+    "th:1543161449": {
+      "history": [
+        {
+          "date": "2026-12-26T01:45:21.173Z",
+          "price": 199
+        }
+      ],
+      "lastChecked": "2026-12-26T01:45:21.173Z",
+      "available": true,
+      "name": "Dungeon Village 2",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/e0/25/9ce025dd-f750-3790-7d70-c3d10f4bf0ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.jpg",
+      "currency": "THB",
+      "currentPrice": 199,
+      "lowestPrice": 199
+    },
+    "th:1623111026": {
+      "history": [
+        {
+          "date": "2026-12-26T01:45:21.173Z",
+          "price": 199
+        }
+      ],
+      "lastChecked": "2026-12-26T01:45:21.173Z",
+      "available": true,
+      "name": "Pocket Academy 3",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/1b/ce/21/1bce214f-52f7-f8f2-5a38-076edf7fca50/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.jpg",
+      "currency": "THB",
+      "currentPrice": 199,
+      "lowestPrice": 199
+    },
+    "th:6756033766": {
+      "history": [
+        {
+          "date": "2026-12-26T01:45:21.173Z",
+          "price": 399
+        }
+      ],
+      "lastChecked": "2026-12-26T01:45:21.173Z",
+      "available": true,
+      "name": "Muv-Luv REMASTERED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/8c/a8/218ca830-530e-7705-a06c-5fcb45fcb6d8/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.jpg",
+      "currency": "THB",
+      "currentPrice": 399,
+      "lowestPrice": 399
+    },
+    "th:6756775816": {
+      "history": [
+        {
+          "date": "2026-12-26T01:45:21.173Z",
+          "price": 399
+        }
+      ],
+      "lastChecked": "2026-12-26T01:45:21.173Z",
+      "available": true,
+      "name": "Muv-Luv Alternative REMASTERED",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/a7/e9/2ba7e9c3-4213-ac24-3782-2bb79cfdd017/AppIcon-0-0-1x_U007emarketing-0-10-0-85-220.png/100x100bb.jpg",
+      "currency": "THB",
+      "currentPrice": 399,
+      "lowestPrice": 399
     }
   }
 }
